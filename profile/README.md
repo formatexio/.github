@@ -1,4 +1,4 @@
-# FormatEx
+# FormaTeX
 
 **LaTeX platform for developers.** REST API, browser editor, and AI that fixes compilation errors — no TeX Live, no Docker, no infrastructure.
 
